@@ -1,12 +1,16 @@
+import { Suspense } from "react";
 import type { Metadata } from "next";
 import { FolderGit2 } from "lucide-react";
+import GithubReposSection, {
+  GithubReposSkeleton,
+} from "@/components/GithubReposSection";
 import ProjectsFilter from "@/components/ProjectsFilter";
 import { projects } from "@/data/portfolioData";
 
 export const metadata: Metadata = {
   title: "Projects",
   description:
-    "Explore Unity 2D games, web RPGs, hackathon prototypes, and software projects built by Nguyen Trung Kien.",
+    "Explore Unity 2D games, web RPGs, hackathon prototypes, and open-source GitHub repositories built by Nguyen Trung Kien.",
 };
 
 export default function ProjectsPage() {
@@ -30,6 +34,10 @@ export default function ProjectsPage() {
       </header>
 
       <ProjectsFilter projects={projects} />
+
+      <Suspense fallback={<GithubReposSkeleton />}>
+        <GithubReposSection />
+      </Suspense>
     </div>
   );
 }
