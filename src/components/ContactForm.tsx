@@ -186,7 +186,7 @@ export default function ContactForm() {
           aria-invalid={Boolean(errors.name)}
           aria-describedby={errors.name ? "name-error" : undefined}
           placeholder="Nguyen Trung Kien"
-          className={`w-full rounded-xl border bg-[#270d54]/90 px-3.5 py-2.5 text-sm text-[#f9f9f9] placeholder:text-slate-300/60 transition-colors disabled:cursor-not-allowed disabled:opacity-60 ${
+          className={`w-full rounded-xl border bg-[#270d54]/90 px-3.5 py-2.5 text-sm text-[#f9f9f9] placeholder:text-slate-300/75 transition-colors disabled:cursor-not-allowed disabled:opacity-60 ${
             errors.name
               ? "border-rose-400 focus-visible:outline-rose-400"
               : "border-slate-400/50 focus:border-[#cb41c6]"
@@ -218,7 +218,7 @@ export default function ContactForm() {
           aria-invalid={Boolean(errors.email)}
           aria-describedby={errors.email ? "email-error" : undefined}
           placeholder="you@example.com"
-          className={`w-full rounded-xl border bg-[#270d54]/90 px-3.5 py-2.5 text-sm text-[#f9f9f9] placeholder:text-slate-300/60 transition-colors disabled:cursor-not-allowed disabled:opacity-60 ${
+          className={`w-full rounded-xl border bg-[#270d54]/90 px-3.5 py-2.5 text-sm text-[#f9f9f9] placeholder:text-slate-300/75 transition-colors disabled:cursor-not-allowed disabled:opacity-60 ${
             errors.email
               ? "border-rose-400 focus-visible:outline-rose-400"
               : "border-slate-400/50 focus:border-[#cb41c6]"
@@ -252,7 +252,7 @@ export default function ContactForm() {
           aria-invalid={Boolean(errors.message)}
           aria-describedby={errors.message ? "message-error" : undefined}
           placeholder="Write at least 10 characters..."
-          className={`w-full resize-y rounded-xl border bg-[#270d54]/90 px-3.5 py-2.5 text-sm text-[#f9f9f9] placeholder:text-slate-300/60 transition-colors disabled:cursor-not-allowed disabled:opacity-60 ${
+          className={`w-full resize-y rounded-xl border bg-[#270d54]/90 px-3.5 py-2.5 text-sm text-[#f9f9f9] placeholder:text-slate-300/75 transition-colors disabled:cursor-not-allowed disabled:opacity-60 ${
             errors.message
               ? "border-rose-400 focus-visible:outline-rose-400"
               : "border-slate-400/50 focus:border-[#cb41c6]"
